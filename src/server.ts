@@ -1,6 +1,19 @@
 import * as http from 'http';
 
-const server = http.createServer( (request: http.IncomingMessage, response: http.ServerResponse) => {}
+import {getListEpisodes} from './controllers/poadcast - controller';
+
+
+
+const server = http.createServer( async (req: http.IncomingMessage, res: http.ServerResponse) => {
+
+        if(req.method === 'GET'){
+
+             await getListEpisodes(req,res);   
+
+
+        }
+
+}
 
 );
 
