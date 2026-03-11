@@ -1,5 +1,5 @@
 
-export interface Poadcast {
+export interface PoadcastModel {
     poadcastName: string;
     episode: string;
     videoId: string;
