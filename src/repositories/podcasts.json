@@ -11,11 +11,17 @@
                     "videoId":"4KDGTdiOV4I",
                     "categories": ["esporte", "corrida"]
                 },
-                 {
+                {
                     "podcastName": "flow",
                     "episode": "NEYMAR JR - Flow #410",
                     "videoId": "7HkP9LQwXy8",
                     "categories": ["esporte", "futebol"]
+                },
+                {
+                    "podcastName": "venus",
+                    "episode": "LEBRON JAMES - Flow #411",
+                    "videoId": "8XyTqWkP3L4",
+                    "categories": ["esporte", "basquete"]
                 }
 
 ]

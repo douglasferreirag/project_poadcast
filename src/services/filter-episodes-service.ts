@@ -1,4 +1,4 @@
-import { repositoryPoadcast } from "../repositories/poadcasts-repository";
+import { repositoryPoadcast } from "../repositories/podcasts-repository";
 
 
 

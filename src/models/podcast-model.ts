@@ -1,6 +1,6 @@
 
 export interface PoadcastModel {
-    poadcastName: string;
+    podcastName: string;
     episode: string;
     videoId: string;
     categories: string[];
