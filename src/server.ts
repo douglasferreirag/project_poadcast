@@ -6,16 +6,22 @@ import {getFilterEpisodes, getListEpisodes} from './controllers/podcast - contro
 
 const server = http.createServer( async (req: http.IncomingMessage, res: http.ServerResponse) => {
 
+
+        //Query String
+
+        const[baseUrl, queryString] = req.url?.split('?') ?? ["", ""];
+
+
         // Listar poadcasts
 
-        if(req.method === 'GET' && req.url === '/api/list') {
+        if(req.method === 'GET' && baseUrl=== '/api/list') {
 
              await getListEpisodes(req,res);   
 
 
         }
 
-        if(req.method === 'GET' && req.url === '/api/episode') {
+        if(req.method === 'GET' && baseUrl=== '/api/episode') {
 
              await getFilterEpisodes(req,res);   
 
