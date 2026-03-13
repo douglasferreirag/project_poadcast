@@ -1,6 +1,7 @@
 import * as http from 'http';
 
 import {getFilterEpisodes, getListEpisodes} from './controllers/podcast - controller';
+import { Routes } from './routes/routes';
 
 
 
@@ -14,14 +15,14 @@ const server = http.createServer( async (req: http.IncomingMessage, res: http.Se
 
         // Listar poadcasts
 
-        if(req.method === 'GET' && baseUrl=== '/api/list') {
+        if(req.method === 'GET' && baseUrl=== Routes.LIST) {
 
              await getListEpisodes(req,res);   
 
 
         }
 
-        if(req.method === 'GET' && baseUrl=== '/api/episode') {
+        if(req.method === 'GET' && baseUrl=== Routes.EPISODE) {
 
              await getFilterEpisodes(req,res);   
 
