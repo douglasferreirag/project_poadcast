@@ -7,7 +7,10 @@ const pathData = path.join(__dirname, '../repositories/podcasts.json');
 
 export const repositoryPoadcast = async  (podcastName?: string) : Promise<PoadcastModel[]> => {
 
-    const rawdata = fs.readFileSync(pathData, 'utf-8');
+    const language = 'utf-8'
+
+    const rawdata = fs.readFileSync(pathData,language );
+
     let jsonFile = JSON.parse(rawdata);
 
     if(podcastName) {
