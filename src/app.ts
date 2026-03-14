@@ -8,7 +8,7 @@ export const app = async (request: http.IncomingMessage, response: http.ServerRe
 
         //Query String
 
-        const[baseUrl, queryString] = request.url?.split('?') ?? ["", ""];
+        const baseUrl = request.url?.split('?') [0];
 
 
         // Listar poadcasts

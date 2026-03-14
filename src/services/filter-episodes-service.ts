@@ -1,6 +1,5 @@
-import { IncomingMessage } from "http";
 import { repositoryPoadcast } from "../repositories/podcasts-repository";
-import { PodcastTransferModel } from "../models/filter-podcast-model";
+import { PodcastTransferModel } from "../models/podcasttransfer-model ";
 import { StatusCode } from "../utils/status-code";
 
 

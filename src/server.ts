@@ -1,4 +1,3 @@
-import { appendFile } from 'fs';
 import * as http from 'http';
 import { app } from './app';
 

@@ -1,4 +1,4 @@
-import { PodcastTransferModel } from "../models/filter-podcast-model";
+import { PodcastTransferModel } from "../models/podcasttransfer-model ";
 import { repositoryPoadcast } from "../repositories/podcasts-repository";
 import { StatusCode } from "../utils/status-code";
 
