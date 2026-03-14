@@ -1,16 +1,16 @@
 import { IncomingMessage } from "http";
 import { repositoryPoadcast } from "../repositories/podcasts-repository";
-import { FilterPodcastModel } from "../models/filter-podcast-model";
+import { PodcastTransferModel } from "../models/filter-podcast-model";
 import { StatusCode } from "../utils/status-code";
 
 
 
-export const serviceFilterEpisodes = async (poadcastName: string | undefined) : Promise<FilterPodcastModel> => {
+export const serviceFilterEpisodes = async (poadcastName: string | undefined) : Promise<PodcastTransferModel> => {
 
 
     // Defini a interface de controle
 
-    let responseFormat: FilterPodcastModel = {
+    let responseFormat: PodcastTransferModel = {
 
         statusCode: 0,
 
@@ -24,12 +24,13 @@ export const serviceFilterEpisodes = async (poadcastName: string | undefined) : 
 
     const data =  await repositoryPoadcast(queryString);
 
-    // verifica se tem conteúdo
+    responseFormat = {
 
-    responseFormat.statusCode = data.length !== 0 ? StatusCode.OK : StatusCode.NO_CONTENT;
+        statusCode : data.length !== 0 ? StatusCode.OK : StatusCode.NO_CONTENT,
 
+        body : data,
 
-    responseFormat.body = data;
+    }
 
 
 

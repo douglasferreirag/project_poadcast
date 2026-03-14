@@ -1,12 +1,12 @@
 import { PoadcastModel } from "./podcast-model";
 
-export interface FilterPodcastModel {
+export interface PodcastTransferModel {
 
     statusCode: number;
     
     body:PoadcastModel[];
 
-    
+
 
 
 }
